@@ -1,0 +1,13 @@
+{
+  "name": "typescript-notes-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsc && node dist/test/server.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "typescript": "^6.0.2"
+  }
+}
